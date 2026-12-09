@@ -32,6 +32,6 @@ jobs:
           pkgname: ${{ env.PKGBUILD_DIR }}
       - name: Commit
         if: ${{ env.PKGBUILD_DIR != '' }}
-        uses: stefanzweifel/git-auto-commit-action@e348103e9026cc0eee72ae06630dbe30c8bf7a79 # v5.1.0
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         with:
           file_pattern: "*/PKGBUILD */.SRCINFO"
